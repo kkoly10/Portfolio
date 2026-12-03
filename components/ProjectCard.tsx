@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import type { Project } from "@/lib/data";
 import { Button } from "./ui/Button";
@@ -25,12 +26,10 @@ export function ProjectCard({ project }: { project: Project }) {
 
   return (
     <article className="card group flex flex-col overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:border-accent/30 hover:shadow-[0_24px_60px_-24px_rgba(31,58,95,0.30)]">
-      {/* Clickable thumbnail -> opens live site in a new tab */}
-      <a
-        href={project.live}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label={`Open the live ${project.name} site in a new tab`}
+      {/* Case study thumbnail */}
+      <Link
+        href={`/work/${project.slug}`}
+        aria-label={`Read the ${project.name} case study`}
         className="relative block aspect-[16/10] w-full overflow-hidden border-b border-line bg-surface-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent/60"
       >
         {imgFailed ? (
@@ -46,9 +45,9 @@ export function ProjectCard({ project }: { project: Project }) {
           />
         )}
         <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-lg bg-ink/80 px-2.5 py-1 text-xs font-medium text-white opacity-0 backdrop-blur transition-opacity duration-200 group-hover:opacity-100">
-          <ExternalIcon className="h-3.5 w-3.5" /> Live
+          Case study →
         </span>
-      </a>
+      </Link>
 
       <div className="flex flex-1 flex-col p-6">
         <h3 className="text-xl font-semibold tracking-tight">{project.name}</h3>
@@ -64,6 +63,7 @@ export function ProjectCard({ project }: { project: Project }) {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-3 pt-1">
+          <Link href={`/work/${project.slug}`} className="inline-flex items-center rounded-xl border border-line px-4 py-2 text-sm font-medium text-accent-soft hover:border-accent/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent/50">Case study →</Link>
           <Button href={project.live} variant="primary" className="px-4 py-2 text-sm">
             <ExternalIcon /> Live Site
           </Button>

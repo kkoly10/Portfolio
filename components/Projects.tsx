@@ -9,7 +9,7 @@ export function Projects() {
       id="projects"
       eyebrow="Featured Work"
       title="Selected Product Engineering Work"
-      subtitle="Selected full-stack products spanning rental SaaS, ecommerce/local delivery, delivery operations, and property management."
+      subtitle="Engineering case studies spanning AI-assisted IT support, fleet and dispatch, rental SaaS, ecommerce, logistics, and property operations."
     >
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
         {projects.map((project) => (
@@ -24,7 +24,7 @@ export function Projects() {
               Additional portfolio
             </p>
             <h3 className="mt-2 text-lg font-semibold tracking-tight">
-              More shipped products and client-facing work
+              More engineering projects
             </h3>
           </div>
           <a
@@ -44,7 +44,8 @@ export function Projects() {
               <div className="flex items-center justify-between gap-3">
                 <h4 className="font-medium text-ink">{project.name}</h4>
                 <div className="flex items-center gap-3 text-xs text-ink/55">
-                  <a
+                  {project.live && (
+                    <a
                     href={project.live}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -52,6 +53,7 @@ export function Projects() {
                   >
                     <ExternalIcon className="h-3.5 w-3.5" /> Live
                   </a>
+                  )}
                   <a
                     href={project.github}
                     target="_blank"

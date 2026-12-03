@@ -17,8 +17,7 @@ export function Contact() {
           Want to review my resume or see the code behind my work?
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-base text-ink/60 sm:text-lg">
-          I&apos;m open to SaaS builds, AI integrations, and full-stack contract
-          work. Let&apos;s talk.
+          I&apos;m interested in IT systems, application support, software engineering, AI automation, and business process improvement opportunities.
         </p>
 
         <div className="mt-8 flex flex-wrap justify-center gap-3">

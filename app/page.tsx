@@ -1,6 +1,7 @@
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Projects } from "@/components/Projects";
+import { Experience } from "@/components/Experience";
 import { WhatIBuild } from "@/components/WhatIBuild";
 import { TechStack } from "@/components/TechStack";
 import { Contact } from "@/components/Contact";
@@ -18,6 +19,7 @@ export default function Home() {
       <main>
         <Hero />
         <Projects />
+        <Experience />
         <WhatIBuild />
         <TechStack />
         <Contact />

@@ -8,7 +8,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://komlankouhiko.com";
 const ogDescription =
-  "Full-stack product engineering across SaaS, ecommerce, delivery operations, data/reporting, testing, and AI-assisted workflows.";
+  "IT operations, application support, full-stack product engineering, and AI workflow automation.";
 
 export const viewport: Viewport = {
   themeColor: "#faf8f5",
@@ -19,9 +19,15 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: `${profile.name} — ${profile.title}`,
   description:
-    "Full-stack software engineer building SaaS, ecommerce, delivery-operations, and data/reporting products with Next.js, React, TypeScript, Supabase/PostgreSQL, MongoDB, REST APIs, testing, and CI/CD.",
+    profile.bio,
   keywords: [
     "Komlan Kouhiko",
+    "IT Operations Administrator",
+    "Application Support",
+    "Construction Technology",
+    "Workflow Automation",
+    "AI Automation",
+    "Microsoft 365",
     "Full-Stack Software Engineer",
     "Product Engineer",
     "SaaS Developer",

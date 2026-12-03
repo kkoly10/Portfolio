@@ -26,8 +26,7 @@ export default function WorkPage() {
           Selected Product Engineering Work
         </h1>
         <p className="mt-4 max-w-2xl text-base text-ink/60 sm:text-lg">
-          Selected full-stack products spanning rental SaaS, ecommerce/local delivery,
-          delivery operations, and property management.
+          Selected engineering work across AI-assisted IT support, fleet and dispatch, rental SaaS, ecommerce, logistics, and property management.
         </p>
 
         <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -65,7 +64,7 @@ export default function WorkPage() {
             Additional portfolio
           </p>
           <h2 id="additional-work" className="mt-2 text-2xl font-semibold tracking-tight">
-            More products I&apos;ve built and operated
+            More engineering projects
           </h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {additionalProjects.map((project) => (
@@ -73,6 +72,7 @@ export default function WorkPage() {
                 <div className="flex flex-wrap items-start justify-between gap-3">
                   <h3 className="text-lg font-semibold tracking-tight">{project.name}</h3>
                   <div className="flex items-center gap-3 text-xs text-ink/55">
+                    {project.live && (
                     <a
                       href={project.live}
                       target="_blank"
@@ -81,6 +81,7 @@ export default function WorkPage() {
                     >
                       <ExternalIcon className="h-3.5 w-3.5" /> Live
                     </a>
+                  )}
                     <a
                       href={project.github}
                       target="_blank"

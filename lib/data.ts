@@ -4,13 +4,13 @@ export const profile = {
   name: "Komlan Kouhiko",
   firstName: "Komlan",
   lastName: "Kouhiko",
-  title: "Full-Stack Software Engineer | Product Engineering",
-  jobTitle: "Full-Stack Software Engineer",
+  title: "IT Systems & Application Support | Software Engineering & AI Automation",
+  jobTitle: "IT Operations Administrator",
   intro:
-    "I build SaaS, ecommerce, delivery-operations, and data/reporting products end to end — from requirements and data modeling through APIs, auth, payments, UI, testing, deployment, and production debugging.",
-  bio: "Komlan Kouhiko is a full-stack software engineer with 2+ years of hands-on experience building SaaS, ecommerce, delivery-operations, and data/reporting products. His work spans Next.js, React, TypeScript, Supabase/PostgreSQL, MongoDB, REST APIs, authentication and role-based access, payments, automated testing, CI/CD, production debugging, and AI-assisted development. His regulated laboratory background adds strong QA, traceability, documentation, and data-integrity discipline.",
+    "I support construction technology and enterprise applications at B&S Site Development and build full-stack software, systems integrations, and AI-powered workflows. I turn operational problems into tested, maintainable applications — from requirements and data models to deployment and troubleshooting.",
+  bio: "Komlan Kouhiko is an IT Operations Administrator at B&S Site Development and an independent full-stack software engineer and product developer at CrecyStudio. His work combines construction application support, Microsoft 365, Entra ID, Intune, Apple device operations, workflow automation, REST APIs, Next.js, TypeScript, PostgreSQL/Supabase, automated testing, and AI-assisted development. His regulated laboratory background strengthens analytical troubleshooting, traceability, documentation, and data quality.",
   github: "https://github.com/kkoly10",
-  linkedin: "https://www.linkedin.com/in/komlan-crecy-olympe-kouhiko-60aa85407/",
+  linkedin: "https://www.linkedin.com/in/researchkomlan/",
   email,
   mailto: `mailto:${email}`,
   resume: "/resume.pdf",
@@ -25,6 +25,18 @@ export const socials = [
 export const knowsAbout = [
   "Full-Stack Software Engineering",
   "Product Engineering",
+  "IT Operations",
+  "Construction Technology",
+  "Application Support",
+  "Workflow Automation",
+  "Microsoft 365",
+  "Microsoft Entra ID",
+  "Microsoft Intune",
+  "SharePoint",
+  "Apple Business Manager",
+  "Raken",
+  "Tenna",
+  "Bluebeam",
   "Next.js",
   "React",
   "TypeScript",
@@ -52,6 +64,8 @@ export function slugify(value: string): string {
 }
 
 export const heroStack = [
+  "Microsoft 365",
+  "Entra ID / Intune",
   "Next.js",
   "TypeScript",
   "Supabase/PostgreSQL",
@@ -75,6 +89,45 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    "slug": "fleiko",
+    "name": "Fleiko",
+    "live": "https://fleiko.com",
+    "github": "https://github.com/kkoly10/Fleet-management-",
+    "title": "Fleet Management & Dispatch Platform",
+    "description": "Built a multi-tenant fleet and dispatch application with vehicle and driver records, maintenance, inspections, fuel and expenses, documents, mapping, and role-based customer access.",
+    "longDescription": "Fleiko combines fleet administration and dispatch workflows in one full-stack application. I built vehicle and driver records, maintenance, inspections, fuel and expense tracking, document workflows, mapping integrations, and a customer portal. The architecture uses PostgreSQL/Supabase and role-scoped data access, with automated Playwright and Vitest checks. I am also evaluating self-hosted routing and route optimization in a separate development lab; that work is not represented as a production feature.",
+    "stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Supabase/PostgreSQL",
+      "Mapbox",
+      "RLS",
+      "Playwright",
+      "Vitest"
+    ],
+    "thumbnail": "/projects/fleiko.jpg"
+  },
+  {
+    "slug": "kocre-it",
+    "name": "Kocre IT",
+    "live": "https://kocreit.com",
+    "github": "https://github.com/kkoly10/IT-Support-E-commerce",
+    "title": "AI-Assisted IT Support & Remote Operations",
+    "description": "Developing an IT support platform and remote automation foundation that connects ticket workflows with AI-assisted diagnosis, authorized device actions, verification, and escalation.",
+    "longDescription": "Kocre IT is an independent IT support platform under active development. The engineering work explores how a support request can become a traceable diagnostic and remediation workflow. The related Personal Commands project provides owner-authorized Mac and Windows tooling for remote operations, with explicit device selection, permissions, command execution, auditability, and outcome verification. I am testing AI-assisted troubleshooting and controlled tool execution before commercial rollout; customer adoption and production resolution-time improvements have not yet been established.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "REST APIs",
+      "LLM Tool Calling",
+      "Remote Automation",
+      "Testing",
+      "Human Supervision"
+    ],
+    "thumbnail": "/projects/kocreit.jpg"
+  },
   {
     slug: "korent",
     name: "Korent",
@@ -168,7 +221,7 @@ export const projects: Project[] = [
 
 export type AdditionalProject = {
   name: string;
-  live: string;
+  live?: string;
   github: string;
   description: string;
 };
@@ -178,19 +231,17 @@ export const additionalProjects: AdditionalProject[] = [
     name: "Proveo",
     live: "https://proveohq.com",
     github: "https://github.com/kkoly10/proveo",
-    description: "AI-integrated service-business SaaS, trialed with 14 active users.",
+    description: "AI-integrated service-business SaaS with booking and customer workflows.",
   },
   {
-    name: "Fleiko",
-    live: "https://fleiko.com",
-    github: "https://github.com/kkoly10/Fleet-management-",
-    description: "Fleet-management SaaS with operational dashboards and an AI Copilot.",
+    name: "TankSight",
+    github: "https://github.com/kkoly10/tanksight-prototype",
+    description: "Inspection reporting and client portal prototype with interactive heatmaps, historical trends, filterable APIs, MongoDB aggregation, PDF exports, and domain tests.",
   },
   {
-    name: "Couranr.com",
-    live: "https://www.couranr.com",
-    github: "https://github.com/kkoly10/couranr-os",
-    description: "Customer-facing same-day and business delivery experience backed by multi-role delivery operations.",
+    name: "Personal Commands",
+    github: "https://github.com/kkoly10/personal-commands",
+    description: "Owner-operated Mac and Windows remote automation platform under development, with device-scoped execution, permissions, audit records, and verification.",
   },
 ];
 
@@ -199,6 +250,10 @@ export function getProject(slug: string): Project | undefined {
 }
 
 export const whatIBuild = [
+  {
+    title: "Business Systems & Automation",
+    description: "Application support, requirements discovery, API integrations, workflow prototypes, documentation, and operational improvements.",
+  },
   {
     title: "SaaS & Operations Platforms",
     description:
@@ -233,6 +288,10 @@ export const whatIBuild = [
 
 export const techStack = [
   {
+    group: "IT Systems & Application Support",
+    items: ["Microsoft 365", "Entra ID", "Intune", "SharePoint", "Apple Business Manager", "Raken", "Tenna", "Bluebeam", "SSO", "MDM"],
+  },
+  {
     group: "Frontend & Application",
     items: ["Next.js", "React", "TypeScript", "JavaScript", "Responsive UI"],
   },
@@ -252,4 +311,43 @@ export const techStack = [
     group: "AI & Developer Tooling",
     items: ["Anthropic/OpenAI APIs", "Claude Code", "OpenAI Codex", "Prompt Guardrails"],
   },
+];
+
+export const experience = [
+  {
+    title: "IT Operations Administrator",
+    company: "B&S Site Development",
+    location: "Manassas, VA",
+    period: "Nov 2026 – Present",
+    description: "Support technology for construction office and field teams, combining application administration, end-user support, device operations, and workflow improvement.",
+    highlights: [
+      "Support Microsoft 365, Entra ID, Intune, employee onboarding/offboarding, SSO, and Raken, Tenna and Bluebeam account and licensing workflows.",
+      "Troubleshoot laptops and mobile devices, coordinate support escalations, and manage device lifecycle activities, including Apple enrollment and recovery.",
+      "Build SharePoint resources and support procedures; prototype payroll reconciliation and assess integration across field timekeeping, job costing, and payroll systems."
+    ],
+  },
+  {
+    title: "Independent Full-Stack Software Engineer / Product Developer",
+    company: "CrecyStudio",
+    location: "Virginia · Remote",
+    period: "2024 – Present",
+    description: "Translate operational problems into full-stack applications, from requirements discovery and data modeling through development, security review, testing, and deployment.",
+    highlights: [
+      "Design role-scoped workflows, data models, REST APIs, payment integrations, and business controls.",
+      "Build with Next.js, TypeScript, PostgreSQL/Supabase, and AI integrations; use Claude Code and OpenAI Codex alongside regression testing and release review."
+    ],
+  },
+];
+
+export const earlierExperience = [
+  { title: "Laboratory Technician – HPLC / UV-Vis Specialist", company: "Elutia", period: "Nov 2025 – May 2026", description: "Regulated medical-device R&D, controlled documentation, analytical troubleshooting, and data integrity." },
+  { title: "QC Analytical Lab Technician II", company: "Vandstrom", period: "Jul 2022 – Nov 2025", description: "Analytical testing, trending, reporting, and quality-focused troubleshooting." },
+  { title: "Laboratory Technician I", company: "Thermo Fisher Scientific", period: "Feb 2020 – Jul 2022", description: "Specimen tracking, inventory, controlled storage, and SOP-driven documentation." },
+];
+
+export const education = [
+  "Bachelor of Science, Biology — University of Maryland",
+  "Associate's Degree, General Studies — Baltimore City Community College",
+  "CompTIA A+ Training — Completed",
+  "Languages: English and French",
 ];

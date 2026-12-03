@@ -34,7 +34,7 @@ export default function OgImage() {
           }}
         >
           <div style={{ width: 12, height: 12, borderRadius: 999, background: "#10b981" }} />
-          Full-stack &amp; product engineering
+          IT systems &amp; product engineering
         </div>
         <div style={{ fontSize: 84, fontWeight: 700, marginTop: 24, letterSpacing: -2 }}>
           {profile.name}
@@ -43,10 +43,10 @@ export default function OgImage() {
           {profile.title}
         </div>
         <div style={{ fontSize: 28, color: "#57534e", marginTop: 32, maxWidth: 900 }}>
-          SaaS, ecommerce, delivery operations, data/reporting, testing, and AI-assisted workflows.
+          Application support, business systems, full-stack software, and AI automation.
         </div>
         <div style={{ display: "flex", gap: 16, marginTop: 40, fontSize: 22, color: "#78716c" }}>
-          Next.js · TypeScript · Supabase/PostgreSQL · MongoDB · REST APIs · Testing
+          Microsoft 365 · Next.js · TypeScript · PostgreSQL · REST APIs · AI
         </div>
       </div>
     ),
